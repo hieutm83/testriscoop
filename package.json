@@ -1,7 +1,14 @@
 {
+  "name": "tetris-coop",
+  "version": "1.0.0",
   "private": true,
   "scripts": {
-    "prepare": "husky install"
+    "prepare": "husky install",
+    "start": "cd server && npm install && npm start",
+    "heroku-postbuild": "cd client && npm install && npm run build"
+  },
+  "engines": {
+    "node": "20.x"
   },
   "devDependencies": {
     "husky": "^9.0.0"
