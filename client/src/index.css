@@ -1,0 +1,59 @@
+:root {
+  /* Bảng màu hồng nhạt */
+  --background-color: #ffeaf0;             /* Nền trang */
+  --surface-color: #ffdce6;                /* Card/Popup */
+  --border-color: rgba(255, 105, 180, 0.4);
+
+  --primary-color: #ff5c93;                /* Nút chính / tiêu điểm */
+  --secondary-color: #ff85a1;              /* Hover nút chính */
+  --accent-color: #ff3d7f;                 /* Điểm nhấn */
+
+  --success-color: #ff7fa6;                /* “Thành công” tông hồng */
+  --danger-color: #ff4d94;                 /* Cảnh báo/lỗi */
+  --warning-color: #ff99b3;                /* Cảnh báo nhẹ */
+
+  --text-color: #4a0033;                   /* Chữ chính */
+  --text-secondary: #7a004b;               /* Chữ phụ */
+}
+
+/* Reset cơ bản */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Nền & chữ toàn trang */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--background-color);
+  color: var(--text-color);
+  min-height: 100vh;
+  overflow-x: hidden;
+}
+
+#root {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* Liên kết */
+a {
+  color: var(--primary-color);
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Thanh cuộn */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: #ffdce6; }
+::-webkit-scrollbar-thumb {
+  background-color: #ff99b3;
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover { background-color: #ff7fa6; }
